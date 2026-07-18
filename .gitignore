@@ -1,0 +1,19 @@
+# Bloquear credenciales y tokens privados de Google Cloud
+client_secret.json
+token.json
+
+# Bloquear la base de datos local de Zepp (Solo archivos de datos CSV)
+*.csv
+
+# Bloquear entornos virtuales de Python y caché del compilador
+env/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bloquear carpetas de configuración del IDE local
+.vscode/
+.idea/
