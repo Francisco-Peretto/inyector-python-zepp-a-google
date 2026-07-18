@@ -14,10 +14,10 @@ Esta solución parte del inconveniente de que Google sincroniza todos los datos 
 ## 🛠️ Requisitos Previos
 
 ### 1. Obtener tus datos de Zepp Life
-1. Ingresá al portal oficial de privacidad de **Huami/Zepp**: `https://huami.com`.
-2. Iniciá sesión vinculando tus credenciales de la cuenta Mi (Xiaomi) o tu ID de Zepp Life.
-3. Solicitá la exportación de datos de **Peso / Composición Corporal** seleccionando tu rango histórico deseado.
-4. Una vez procesado, descargá el archivo `.zip`, descomprimilo en tu PC y colocá el archivo `.csv` de métricas (que se encuentra originalmente dentro de la carpeta interna llamada `BODY`) exactamente adentro de la carpeta raíz de este script.
+1. Ingresá a tu aplicación Zepp Life.
+2. Dirigite a Perfil → Ajustes → Seguridad y privacidad de la información personal → Ejercer los derechos de usuario.
+3. Solicitá la exportación de datos de **Composición Corporal** seleccionando tu rango histórico deseado.
+4. Una vez procesado, el archivo `.zip` será enviado a tu correo electrónico. Descomprimilo en tu PC y colocá el archivo `.csv` de métricas (que se encuentra originalmente dentro de la carpeta interna llamada `BODY`) exactamente adentro de la carpeta raíz de este script.
 
 ### 2. Configurar la Consola de Google Cloud
 Para que el script pueda interactuar de forma segura con la nube de Google, debés generar tus propias llaves de desarrollo (este proceso es personal y obligatorio por regulaciones de protección de datos de Google):
